@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: cnhb-school-portal
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: HTTPS
+        value: "1"
+      - key: DATA_DIR
+        value: /var/data
+      - key: SCHOOL_CODE
+        value: CNHB
+      - key: SCHOOL_NAME
+        value: Trường THPT CNHB
+      - key: SCHOOL_DOMAIN
+        value: cnhb.edu.vn
+    disk:
+      name: cnhb-data
+      mountPath: /var/data
+      sizeGB: 2

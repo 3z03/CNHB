@@ -1,0 +1,14 @@
+{
+  "name": "cnhb-school-portal",
+  "version": "1.0.0",
+  "description": "Cổng thông tin nhà trường CNHB — Thời khoá biểu, Tài liệu, Vi phạm, Bảng xếp hạng, Phân công trực tuần",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
